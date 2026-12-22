@@ -39,3 +39,4 @@
 0.0.0.0 tekskillsinc.com
 0.0.0.0 agileglobalsolutions.com
 0.0.0.0 quest-global.com
+0.0.0.0 tanishasystems.com
